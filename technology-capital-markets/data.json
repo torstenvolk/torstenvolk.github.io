@@ -1,0 +1,405 @@
+{
+  "last_review": null,
+  "snapshot": "2026-12-07",
+  "review_note": "Initial dashboard imported from the existing source-linked comparisons. A new source review has not yet run.",
+  "sections": [
+    {
+      "id": "venture",
+      "title": "Private technology financing",
+      "metric": "Reported private equity financing • USD billions",
+      "scope": "Largest reported distinct private technology venture, growth and strategic equity financings, including secondary transactions; excludes IPOs, concurrent IPO placements and debt-only deals. Ranked by disclosed rounded USD billions. Announced or filed by cutoff; one record per financing, including first close if still open. Not a measure of cash received.",
+      "scale": "linear",
+      "periods": {
+        "2024": {
+          "cutoff": "2024-12-06",
+          "label": "Jan 1–Dec 6",
+          "deals": [
+            {
+              "name": "Vantage Data Centers",
+              "detail": "Jun close",
+              "amount": 9.2,
+              "source": "https://vantage-dc.com/news/vantage-data-centers-completes-9-2-billion-equity-investment-led-by-digitalbridge-and-silver-lake/",
+              "id": "Vantage Data Centers | Jun close"
+            },
+            {
+              "name": "OpenAI",
+              "detail": "Oct",
+              "amount": 6.6,
+              "source": "https://openai.com/index/scale-the-benefits-of-ai/",
+              "id": "OpenAI | Oct"
+            },
+            {
+              "name": "xAI",
+              "detail": "May · B",
+              "amount": 6,
+              "source": "https://x.ai/news/series-b",
+              "id": "xAI | May · B"
+            },
+            {
+              "name": "xAI",
+              "detail": "Nov · C",
+              "amount": 6,
+              "source": "https://www.sec.gov/Archives/edgar/data/2002695/000200269524000003/xslFormDX01/primary_doc.xml",
+              "id": "xAI | Nov · C"
+            },
+            {
+              "name": "Waymo",
+              "detail": "Oct",
+              "amount": 5.6,
+              "source": "https://waymo.com/blog/2024/10/investing-to-bring-the-waymo-driver-to-more-riders/",
+              "id": "Waymo | Oct"
+            },
+            {
+              "name": "Anthropic",
+              "detail": "Nov",
+              "amount": 4,
+              "source": "https://www.aboutamazon.com/news/aws/amazon-invests-additional-4-billion-anthropic-ai",
+              "id": "Anthropic | Nov"
+            },
+            {
+              "name": "Veeam",
+              "detail": "Dec",
+              "amount": 2,
+              "source": "https://www.veeam.com/company/press-release/veeam-the-worlds-1-leader-in-data-resilience-welcomes-new-investors-with-a-dollar15-billion-valuation.html",
+              "id": "Veeam | Dec"
+            },
+            {
+              "name": "EdgeCore",
+              "detail": "Sep",
+              "amount": 1.9,
+              "source": "https://edgecore.com/resources/press-releases/edgecore-digital-infrastructure-completes-1-9-billion-equity-investment-to-fuel-continued-rapid-development-of-hyperscale-data-centers-designed-for-density",
+              "id": "EdgeCore | Sep"
+            },
+            {
+              "name": "NIO China",
+              "detail": "Sep",
+              "amount": 1.9,
+              "source": "https://ir.nio.com/news-releases/news-release-details/nio-announces-rmb33-billion-investment-nio-china-strategic/",
+              "id": "NIO China | Sep"
+            },
+            {
+              "name": "Anduril",
+              "detail": "Aug · F",
+              "amount": 1.5,
+              "source": "https://www.anduril.com/news/anduril-raises-usd1-5-billion-to-rebuild-the-arsenal-of-democracy",
+              "id": "Anduril | Aug · F"
+            }
+          ]
+        },
+        "2025": {
+          "cutoff": "2025-12-06",
+          "label": "Jan 1–Dec 6",
+          "deals": [
+            {
+              "name": "OpenAI",
+              "detail": "Mar",
+              "amount": 40,
+              "source": "https://news.crunchbase.com/venture/largest-funding-rounds-genai-defense-eoy-2025/",
+              "id": "OpenAI | Mar"
+            },
+            {
+              "name": "Scale AI",
+              "detail": "Jun",
+              "amount": 14.3,
+              "source": "https://news.crunchbase.com/venture/largest-funding-rounds-genai-defense-eoy-2025/",
+              "id": "Scale AI | Jun"
+            },
+            {
+              "name": "Anthropic",
+              "detail": "Sep · F",
+              "amount": 13,
+              "source": "https://news.crunchbase.com/venture/largest-funding-rounds-genai-defense-eoy-2025/",
+              "id": "Anthropic | Sep · F"
+            },
+            {
+              "name": "Project Prometheus",
+              "detail": "Nov",
+              "amount": 6.2,
+              "source": "https://news.crunchbase.com/venture/largest-funding-rounds-genai-defense-eoy-2025/",
+              "id": "Project Prometheus | Nov"
+            },
+            {
+              "name": "xAI",
+              "detail": "Jul",
+              "amount": 5.3,
+              "source": "https://news.crunchbase.com/venture/largest-funding-rounds-genai-defense-eoy-2025/",
+              "id": "xAI | Jul"
+            },
+            {
+              "name": "Anthropic",
+              "detail": "Mar · E",
+              "amount": 3.5,
+              "source": "https://news.crunchbase.com/venture/largest-funding-rounds-genai-defense-eoy-2025/",
+              "id": "Anthropic | Mar · E"
+            },
+            {
+              "name": "Anduril",
+              "detail": "Jun · G",
+              "amount": 2.5,
+              "source": "https://news.crunchbase.com/venture/largest-funding-rounds-genai-defense-eoy-2025/",
+              "id": "Anduril | Jun · G"
+            },
+            {
+              "name": "Anysphere",
+              "detail": "Nov · D",
+              "amount": 2.3,
+              "source": "https://news.crunchbase.com/venture/largest-funding-rounds-genai-defense-eoy-2025/",
+              "id": "Anysphere | Nov · D"
+            },
+            {
+              "name": "Binance",
+              "detail": "Mar",
+              "amount": 2,
+              "source": "https://news.crunchbase.com/venture/largest-funding-rounds-genai-defense-eoy-2025/",
+              "id": "Binance | Mar"
+            },
+            {
+              "name": "Mistral AI",
+              "detail": "Sep",
+              "amount": 2,
+              "source": "https://news.crunchbase.com/venture/largest-funding-rounds-genai-defense-eoy-2025/",
+              "id": "Mistral AI | Sep"
+            }
+          ]
+        },
+        "2026": {
+          "cutoff": "2026-12-06",
+          "label": "Jan 1–Dec 6",
+          "deals": [
+            {
+              "name": "OpenAI",
+              "detail": "Mar",
+              "amount": 122,
+              "source": "https://openai.com/index/accelerating-the-next-phase-ai/",
+              "id": "OpenAI | Mar"
+            },
+            {
+              "name": "Anthropic",
+              "detail": "May · H",
+              "amount": 65,
+              "source": "https://www.anthropic.com/news/series-h",
+              "id": "Anthropic | May · H"
+            },
+            {
+              "name": "Anthropic",
+              "detail": "Feb · G",
+              "amount": 30,
+              "source": "https://www.anthropic.com/news/anthropic-raises-30-billion-series-g-funding-380-billion-post-money-valuation",
+              "id": "Anthropic | Feb · G"
+            },
+            {
+              "name": "xAI",
+              "detail": "Jan · E",
+              "amount": 20,
+              "source": "https://dealroom.co/deep-dives/global/",
+              "id": "xAI | Jan · E"
+            },
+            {
+              "name": "Waymo",
+              "detail": "Feb",
+              "amount": 16,
+              "source": "https://waymo.com/blog/2026/02/waymo-raises-usd16-billion-investment-round/",
+              "id": "Waymo | Feb"
+            },
+            {
+              "name": "DeepSeek",
+              "detail": "Oct · B",
+              "amount": 15.9,
+              "source": "https://news.crunchbase.com/venture/october-2026-global-startup-funding-strong-china-deepseek/",
+              "id": "DeepSeek | Oct · B"
+            },
+            {
+              "name": "Project Prometheus",
+              "detail": "Jun",
+              "amount": 12,
+              "source": "https://dealroom.co/deep-dives/global/",
+              "id": "Project Prometheus | Jun"
+            },
+            {
+              "name": "OpenAI",
+              "detail": "Nov first close",
+              "amount": 11,
+              "source": "https://news.crunchbase.com/venture/november-2026-global-startup-funding-anthropic-ipo-numbers/",
+              "id": "OpenAI | Nov first close"
+            },
+            {
+              "name": "Blue Origin",
+              "detail": "Jul",
+              "amount": 10,
+              "source": "https://dealroom.co/deep-dives/global/",
+              "id": "Blue Origin | Jul"
+            },
+            {
+              "name": "DeepSeek",
+              "detail": "Jun · A",
+              "amount": 7.4,
+              "source": "https://dealroom.co/deep-dives/global/",
+              "id": "DeepSeek | Jun · A"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ipo",
+      "title": "Technology IPOs",
+      "metric": "Gross base offering • USD billions",
+      "scope": "Selected first-time technology listings, not a comprehensive global ranking. Includes selling shareholders; excludes over-allotments and concurrent private placements. Non-USD offerings are approximate.",
+      "scale": "log",
+      "periods": {
+        "2025": {
+          "cutoff": "2025-12-31",
+          "label": "Full year",
+          "deals": [
+            {
+              "name": "CoreWeave",
+              "detail": "",
+              "amount": 1.5,
+              "source": "https://investors.coreweave.com/news/news-details/2025/CoreWeave-Announces-Pricing-of-Initial-Public-Offering/default.aspx",
+              "id": "CoreWeave"
+            },
+            {
+              "name": "Klarna",
+              "detail": "",
+              "amount": 1.372,
+              "source": "https://investors.klarna.com/News--Events/news/news-details/2025/Klarna-Announces-Pricing-of-its-Initial-Public-Offering/default.aspx",
+              "id": "Klarna"
+            },
+            {
+              "name": "LG Electronics India",
+              "detail": "",
+              "amount": 1.31,
+              "source": "https://www.lg.com/content/dam/lge/in/migration/lginvestorrelations/IRPdf/Prospectus-Filing-Version.pdf#page=3",
+              "id": "LG Electronics India"
+            },
+            {
+              "name": "Figma",
+              "detail": "",
+              "amount": 1.219,
+              "source": "https://investor.figma.com/news-events/news/news-details/2025/Figma-Announces-Pricing-of-Initial-Public-Offering/default.aspx",
+              "id": "Figma"
+            },
+            {
+              "name": "Swiss Marketplace Group",
+              "detail": "",
+              "amount": 1.14,
+              "source": "https://www.six-group.com/en/newsroom/media-releases/2025/20250919-smg-ipo.html",
+              "id": "Swiss Marketplace Group"
+            },
+            {
+              "name": "Moore Threads",
+              "detail": "",
+              "amount": 1.13,
+              "source": "https://static.cninfo.com.cn/finalpage/2026-04-27/1225197643.PDF#page=70",
+              "id": "Moore Threads"
+            },
+            {
+              "name": "Bullish",
+              "detail": "",
+              "amount": 1.11,
+              "source": "https://www.bullish.com/news-insights/pricing-of-upsized-initial-public-offering",
+              "id": "Bullish"
+            },
+            {
+              "name": "Circle",
+              "detail": "",
+              "amount": 1.054,
+              "source": "https://www.circle.com/pressroom/circle-announces-pricing-of-upsized-initial-public-offering",
+              "id": "Circle"
+            },
+            {
+              "name": "BETA Technologies",
+              "detail": "",
+              "amount": 1.015,
+              "source": "https://investors.beta.team/financials/annual-reports/content/0001193125-25-265029/d89594d424b4.htm",
+              "id": "BETA Technologies"
+            },
+            {
+              "name": "Navan",
+              "detail": "",
+              "amount": 0.923,
+              "source": "https://investors.navan.com/news-releases/news-release-details/navan-announces-closing-initial-public-offering",
+              "id": "Navan"
+            }
+          ]
+        },
+        "2026": {
+          "cutoff": "2026-12-07",
+          "label": "Through Dec 7",
+          "deals": [
+            {
+              "name": "Anthropic",
+              "detail": "",
+              "amount": 81.34,
+              "source": "https://www.anthropic.com/news/anthropic-prices-initial-public-offering?hl=en-US",
+              "id": "Anthropic"
+            },
+            {
+              "name": "SpaceX",
+              "detail": "",
+              "amount": 75.0,
+              "source": "https://ir.spacex.com/updates/releases-details/2026/Space-Exploration-Technologies-Corp--Announces-Pricing-of-Initial-Public-Offering/default.aspx?linkId=959891244",
+              "id": "SpaceX"
+            },
+            {
+              "name": "CXMT",
+              "detail": "",
+              "amount": 8.6,
+              "source": "https://www.investing.com/news/stock-market-news/china-memory-chipmaker-cxmt-set-for-shanghai-debut-after-asias-biggest-ipo-4812927",
+              "id": "CXMT"
+            },
+            {
+              "name": "Cerebras",
+              "detail": "",
+              "amount": 5.55,
+              "source": "https://www.cerebras.ai/press-release/cerebras-systems-announces-pricing-of-initial-public-offering",
+              "id": "Cerebras"
+            },
+            {
+              "name": "Jio Platforms",
+              "detail": "",
+              "amount": 3.2,
+              "source": "https://myjiostatic.cdn.jio.com/cms/assets/about/oct-26/Allotment%20Advertisement.pdf#page=1",
+              "id": "Jio Platforms"
+            },
+            {
+              "name": "Bending Spoons",
+              "detail": "",
+              "amount": 1.681,
+              "source": "https://www.nasdaq.com/press-release/bending-spoons-spa-announces-closing-initial-public-offering-2026-07-02?trk=article-ssr-frontend-pulse_little-text-block",
+              "id": "Bending Spoons"
+            },
+            {
+              "name": "Quantinuum",
+              "detail": "",
+              "amount": 1.68,
+              "source": "https://www.quantinuum.com/press-releases/quantinuum-announces-pricing-of-upsized-initial-public-offering",
+              "id": "Quantinuum"
+            },
+            {
+              "name": "Arxis",
+              "detail": "",
+              "amount": 1.134,
+              "source": "https://ir.arxis.com/news-releases/news-release-details/arcline-backed-arxis-announces-pricing-its-initial-public",
+              "id": "Arxis"
+            },
+            {
+              "name": "HKC",
+              "detail": "",
+              "amount": 1.09,
+              "source": "https://www.szse.cn/enqfii/szsenews/t20260626_621271.html",
+              "id": "HKC"
+            },
+            {
+              "name": "Csquare",
+              "detail": "",
+              "amount": 1.05,
+              "source": "https://www.sec.gov/Archives/edgar/data/2105398/000210539826000007/csqr-ex99_1.htm",
+              "id": "Csquare"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}
