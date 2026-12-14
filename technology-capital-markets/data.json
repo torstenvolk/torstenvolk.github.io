@@ -1,18 +1,18 @@
 {
-  "last_review": null,
-  "snapshot": "2026-12-07",
-  "review_note": "Initial dashboard imported from the existing source-linked comparisons. A new source review has not yet run.",
+  "last_review": "2026-12-14",
+  "snapshot": "2026-12-13",
+  "review_note": "Blue Origin’s Series A was announced Dec 7 at more than $10B. No newly reviewed IPO displaced a displayed deal.",
   "sections": [
     {
       "id": "venture",
       "title": "Private technology financing",
       "metric": "Reported private equity financing • USD billions",
-      "scope": "Largest reported distinct private technology venture, growth and strategic equity financings, including secondary transactions; excludes IPOs, concurrent IPO placements and debt-only deals. Ranked by disclosed rounded USD billions. Announced or filed by cutoff; one record per financing, including first close if still open. Not a measure of cash received.",
+      "scope": "Largest reported distinct private technology venture, growth and strategic equity financings, including secondary transactions; excludes IPOs, concurrent IPO placements and debt-only deals. Ranked by disclosed rounded USD billions. Announced or filed by cutoff; one record per financing, including first close if still open. Not a measure of cash received. A “+” marks a disclosed lower bound; totals and multiples that include it are also lower bounds. Ranks use reported values or lower bounds when exact amounts are unavailable.",
       "scale": "linear",
       "periods": {
         "2024": {
-          "cutoff": "2024-12-06",
-          "label": "Jan 1–Dec 6",
+          "cutoff": "2024-12-13",
+          "label": "Jan 1–Dec 13",
           "deals": [
             {
               "name": "Vantage Data Centers",
@@ -87,8 +87,8 @@
           ]
         },
         "2025": {
-          "cutoff": "2025-12-06",
-          "label": "Jan 1–Dec 6",
+          "cutoff": "2025-12-13",
+          "label": "Jan 1–Dec 13",
           "deals": [
             {
               "name": "OpenAI",
@@ -163,8 +163,8 @@
           ]
         },
         "2026": {
-          "cutoff": "2026-12-06",
-          "label": "Jan 1–Dec 6",
+          "cutoff": "2026-12-13",
+          "label": "Jan 1–Dec 13",
           "deals": [
             {
               "name": "OpenAI",
@@ -224,10 +224,12 @@
             },
             {
               "name": "Blue Origin",
-              "detail": "Jul",
+              "detail": "Dec 7 · Series A",
               "amount": 10,
-              "source": "https://dealroom.co/deep-dives/global/",
-              "id": "Blue Origin | Jul"
+              "source": "https://www.blueorigin.com/news/blue-origin-raises-more-than-10-billion-in-series-a",
+              "id": "Blue Origin | Series A",
+              "date": "2026-12-07",
+              "amount_is_lower_bound": true
             },
             {
               "name": "DeepSeek",
@@ -244,7 +246,7 @@
       "id": "ipo",
       "title": "Technology IPOs",
       "metric": "Gross base offering • USD billions",
-      "scope": "Selected first-time technology listings, not a comprehensive global ranking. Includes selling shareholders; excludes over-allotments and concurrent private placements. Non-USD offerings are approximate.",
+      "scope": "Selected first-time technology listings, not a comprehensive global ranking. Includes selling shareholders; excludes over-allotments and concurrent private placements. Non-USD offerings are approximate. The Dec 7–13 screen covered reporting and listing calendars in major markets, including the US, mainland China, Hong Kong, India, Japan, South Korea and Taiwan. No newly verified deal cleared the $1.05B display cutoff.",
       "scale": "log",
       "periods": {
         "2025": {
@@ -324,15 +326,19 @@
           ]
         },
         "2026": {
-          "cutoff": "2026-12-07",
-          "label": "Through Dec 7",
+          "cutoff": "2026-12-13",
+          "label": "Through Dec 13",
           "deals": [
             {
               "name": "Anthropic",
               "detail": "",
               "amount": 81.34,
-              "source": "https://www.anthropic.com/news/anthropic-prices-initial-public-offering?hl=en-US",
-              "id": "Anthropic"
+              "source": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm",
+              "id": "Anthropic",
+              "date": "2026-11-19",
+              "offering_shares": 980000000,
+              "offer_price": 83,
+              "offer_currency": "USD"
             },
             {
               "name": "SpaceX",
@@ -360,7 +366,10 @@
               "detail": "",
               "amount": 3.2,
               "source": "https://myjiostatic.cdn.jio.com/cms/assets/about/oct-26/Allotment%20Advertisement.pdf#page=1",
-              "id": "Jio Platforms"
+              "id": "Jio Platforms",
+              "date": "2026-10-28",
+              "base_offering_local": 301876000000,
+              "offer_currency": "INR"
             },
             {
               "name": "Bending Spoons",
@@ -394,8 +403,11 @@
               "name": "Csquare",
               "detail": "",
               "amount": 1.05,
-              "source": "https://www.sec.gov/Archives/edgar/data/2105398/000210539826000007/csqr-ex99_1.htm",
-              "id": "Csquare"
+              "source": "https://www.sec.gov/Archives/edgar/data/2105398/000110465926084616/tm264837d22_8k.htm",
+              "id": "Csquare",
+              "offering_shares": 50000000,
+              "offer_price": 21,
+              "offer_currency": "USD"
             }
           ]
         }
